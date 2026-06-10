@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Audit Dashboard</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <h2>CA Dashboard</h2>
+  <p>📊 Overview</p>
+  <p>⚠️ Risk Analysis</p>
+  <p>📁 Audit Data</p>
+  <p>📈 Reports</p>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="main">
+
+  <h1>Audit Risk Dashboard</h1>
+
+  <!-- CSV UPLOAD -->
+  <h3>Upload CSV File</h3>
+  <input type="file" id="fileInput" accept=".csv">
+
+  <!-- KPI SECTION -->
+  <h3>KPI Overview</h3>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Total Sales</h3>
+      <p id="sales">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Total Expenses</h3>
+      <p id="expenses">0</p>
+    </div>
+
+    <div class="card">
+      <h3>High Risk Months</h3>
+      <p id="highValue">0</p>
+    </div>
+
+  </div>
+
+  <!-- CHART -->
+  <h3>Trend Analysis</h3>
+  <canvas id="myChart"></canvas>
+
+  <!-- ALERTS -->
+  <h3>Audit Alerts</h3>
+  <ul id="alerts"></ul>
+
+</div>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
